@@ -1,0 +1,5 @@
+	 customer name:  vijay
+	customer address: puducherry
+	customer number: 2525654products:soap
+	 price:10
+	 date:12.5.2025

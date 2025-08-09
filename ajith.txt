@@ -1,0 +1,3 @@
+	 customer name:  ajith
+	customer address: chennai
+	customer number: 9875424

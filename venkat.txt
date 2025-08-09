@@ -1,0 +1,5 @@
+	 customer name:  venkat
+	customer address: puducherry
+	customer number: 123456	 customer name:  venkat
+	customer address: puducherry
+	customer number: 123456

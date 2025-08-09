@@ -1,0 +1,5 @@
+	 customer name:  vijay
+	customer address: chennai
+	customer number: 9658455products:pen
+	 price:5
+	 date:12/05/2003
